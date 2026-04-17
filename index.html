@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrainRotBall</title>
+    <style>
+        :root {
+            color-scheme: dark;
+            font-family: Inter, Arial, sans-serif;
+            background: radial-gradient(circle at top, #1d1d2d 0%, #0d0d14 55%, #07070c 100%);
+            color: #f6f6f8;
+        }
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+        }
+        .container {
+            width: min(100%, 980px);
+            padding: 36px;
+            border-radius: 28px;
+            background: rgba(11, 13, 27, 0.85);
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
+            backdrop-filter: blur(18px);
+        }
+        h1 {
+            margin: 0 0 16px;
+            font-size: clamp(2.5rem, 4vw, 4rem);
+            letter-spacing: -0.05em;
+        }
+        p.lead {
+            margin: 0 0 28px;
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: #d7d7e2;
+        }
+        .buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-bottom: 36px;
+        }
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 24px;
+            border-radius: 999px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: transform 0.15s ease, box-shadow 0.15s ease;
+        }
+        .button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 18px 34px rgba(255, 0, 90, 0.2);
+        }
+        .primary {
+            background: linear-gradient(135deg, #ff0050 0%, #ff7bd8 100%);
+            color: #fff;
+        }
+        .secondary {
+            background: rgba(255, 255, 255, 0.08);
+            color: #f6f6f8;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .features {
+            display: grid;
+            gap: 18px;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        }
+        .feature {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 20px;
+            border-radius: 18px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .feature strong {
+            display: block;
+            margin-bottom: 10px;
+            font-size: 1rem;
+            color: #fff;
+        }
+        .feature span {
+            color: #c8c8d2;
+            line-height: 1.65;
+        }
+        footer {
+            margin-top: 36px;
+            font-size: 0.95rem;
+            color: #8d8da0;
+        }
+        @media (max-width: 620px) {
+            .container {
+                padding: 24px;
+            }
+            .buttons {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>BrainRotBall</h1>
+        <p class="lead">A stylish link-in-bio page for Instagram, TikTok, and social growth. Perfect for sending followers to your TikTok, website, and tutorials from one place.</p>
+        <div class="buttons">
+            <a class="button primary" href="https://www.tiktok.com/@brainrotball6" target="_blank" rel="noopener">Visit TikTok</a>
+            <a class="button secondary" href="https://brainrotball.com/" target="_blank" rel="noopener">Visit BrainRotBall.com</a>
+        </div>
+        <div class="features">
+            <div class="feature">
+                <strong>Instagram bio ready</strong>
+                <span>Add this page as your bio link and give visitors a clean entry point to your brand.</span>
+            </div>
+            <div class="feature">
+                <strong>Link in bio ready</strong>
+                <span>Easy page for people to access your TikTok and website from one place.</span>
+            </div>
+            <div class="feature">
+                <strong>Viral content focus</strong>
+                <span>Showcases your football AI tutorials and branded content in a clean format.</span>
+            </div>
+        </div>
+        <footer>Open this file locally in your browser, or serve it with a simple local server for sharing. The buttons point to your TikTok and your website.</footer>
+    </div>
+</body>
+</html>
